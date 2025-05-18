@@ -6,9 +6,9 @@ CardScanner is a free, offline-first desktop tool designed to help trading card 
 
 ## 📚 Wiki Contents
 
-* [[Roadmap and Feature Plan](https://chatgpt.com/g/g-p-6820ebca64148191bf0478e346a0bb21-card-scanner-utility/c/Roadmap-and-Feature-Plan)](./Roadmap-and-Feature-Plan) — Proposed enhancements, development roadmap, and contribution ideas
-* [[User Guide](https://github.com/jmtrafny/card-scanner/blob/main/README.md)](https://github.com/jmtrafny/card-scanner/blob/main/README.md) — Step-by-step walkthrough for scanning and price lookups
-* [[Developer Guide](https://github.com/jmtrafny/card-scanner/blob/main/DevReadme.md)](https://github.com/jmtrafny/card-scanner/blob/main/DevReadme.md) — Setup instructions, build tips, and structure overview
+* [Roadmap and Feature Plan](./Roadmap-and-Feature-Plan) — Proposed enhancements, development roadmap, and contribution ideas
+* [User Guide](https://github.com/jmtrafny/card-scanner/blob/main/README.md) — Step-by-step walkthrough for scanning and price lookups
+* [Developer Guide](https://github.com/jmtrafny/card-scanner/blob/main/DevReadme.md) — Setup instructions, build tips, and structure overview
 
 ---
 
