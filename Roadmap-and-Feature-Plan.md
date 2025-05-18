@@ -25,10 +25,9 @@ This page documents potential improvements, feature proposals, and a high-level 
 
 ### 🔹 High Priority
 
-* **Fuzzy Matching for Card Names**
+✅ ~~**Fuzzy Matching for Card Names**~~ Done!
 
-  * Integrate RapidFuzz to autocorrect OCR output against known card lists
-  * Support Pokémon, MTG, Yu-Gi-Oh checklists
+  * Need to add more options to match against!
 
 ### 🔹 Medium Priority
 
