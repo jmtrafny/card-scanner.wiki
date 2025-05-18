@@ -18,7 +18,7 @@ CardScanner is a free, offline-first desktop tool designed to help trading card 
 * **UI Framework:** Tkinter with ttkbootstrap
 * **OCR Engine:** Tesseract
 * **Packaging:** PyInstaller `.exe` for Windows
-* **License:** MIT ([[LICENSE.txt](https://github.com/jmtrafny/card-scanner/blob/main/LICENSE.txt)](https://github.com/jmtrafny/card-scanner/blob/main/LICENSE.txt))
+* **License:** MIT ([LICENSE.txt](https://github.com/jmtrafny/card-scanner/blob/main/LICENSE.txt))
 
 ---
 
@@ -26,4 +26,4 @@ CardScanner is a free, offline-first desktop tool designed to help trading card 
 
 Created for my brother — now shared with the community.
 
-For feedback, ideas, or bugs, open an [[issue](https://github.com/jmtrafny/card-scanner/issues)](https://github.com/jmtrafny/card-scanner/issues) or [[pull request](https://github.com/jmtrafny/card-scanner/pulls)](https://github.com/jmtrafny/card-scanner/pulls).
+For feedback, ideas, or bugs, open an [issue](https://github.com/jmtrafny/card-scanner/issues) or [pull request](https://github.com/jmtrafny/card-scanner/pulls).
