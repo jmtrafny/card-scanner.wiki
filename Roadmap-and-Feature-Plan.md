@@ -25,9 +25,8 @@ This page documents potential improvements, feature proposals, and a high-level 
 
 ### 🔹 High Priority
 
-✅ ~~**Fuzzy Matching for Card Names**~~ Done!
 
-  * Need to add more options to match against!
+
 
 ### 🔹 Medium Priority
 
@@ -65,7 +64,7 @@ This page documents potential improvements, feature proposals, and a high-level 
 
 ### Phase 1: Accuracy and Corrections
 
-* [ ] Add fuzzy matching using RapidFuzz
+* ✅ Add fuzzy matching using RapidFuzz
 * [ ] Add retry/manual correction for OCR failures
 
 ### Phase 2: Batch and Metadata Improvements
